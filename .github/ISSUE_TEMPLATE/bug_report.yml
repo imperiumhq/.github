@@ -7,7 +7,7 @@ body:
       value: |
         Thanks for reporting this. If it's a security problem, stop here and report it privately from the Security tab, or email security@imperiumpanel.com.
 
-        Questions and setup help are quicker on [Discord](https://discord.gg/T5n38kwYDq).
+        Questions and setup help are quicker on [Discord](https://discord.gg/gamepanel).
   - type: textarea
     id: what-happened
     attributes:

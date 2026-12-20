@@ -47,7 +47,7 @@ Imperium is in alpha and not ready for production. The panel is designed and bei
 
 ### Get involved
 
-- Chat with us on [Discord](https://discord.gg/T5n38kwYDq).
+- Chat with us on [Discord](https://discord.gg/gamepanel).
 - Read the [contributing guide](https://github.com/imperiumhq/panel/blob/main/CONTRIBUTING.md) and pick something from the [good first issues](https://github.com/imperiumhq/panel/blob/main/ROADMAP.md#good-first-issues).
 - Report security problems privately. See our [security policy](https://github.com/imperiumhq/.github/blob/main/SECURITY.md).
 

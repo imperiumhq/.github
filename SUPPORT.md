@@ -4,7 +4,7 @@ Imperium is in alpha, so things will break. Here is where to go.
 
 ## Questions and help
 
-- **Discord:** [discord.gg/T5n38kwYDq](https://discord.gg/T5n38kwYDq). The quickest way to get an answer from the team and the community. Ask about setup, templates, games or anything else.
+- **Discord:** [discord.gg/gamepanel](https://discord.gg/gamepanel). The quickest way to get an answer from the team and the community. Ask about setup, templates, games or anything else.
 - **Docs:** [imperiumpanel.com/docs](https://imperiumpanel.com/docs). Install guides, how things work, and answers to common questions. Spotted a mistake? The docs live in [imperiumhq/docs](https://github.com/imperiumhq/docs) and pull requests are welcome.
 
 Please ask questions on Discord rather than in GitHub issues. Issues are for bugs and feature requests, and questions there are easy to miss.
