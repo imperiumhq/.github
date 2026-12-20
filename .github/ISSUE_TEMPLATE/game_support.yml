@@ -1,0 +1,58 @@
+name: Game or template request
+description: Ask for a game, or a version of one, that Imperium doesn't run well yet.
+title: "Game: "
+labels: ["game support", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Imperium runs Pterodactyl eggs as they are, so many games work already. If you have an egg that almost works, attach it below. That's the quickest way to get a game supported.
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      placeholder: Project Zomboid
+    validations:
+      required: true
+  - type: input
+    id: links
+    attributes:
+      label: Links
+      description: Steam page, official dedicated server docs, or the download page.
+    validations:
+      required: true
+  - type: dropdown
+    id: today
+    attributes:
+      label: What happens today?
+      options:
+        - There's no template for it
+        - A Pterodactyl egg exists but doesn't work in Imperium
+        - It runs, but a panel feature is missing for it
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: needs
+    attributes:
+      label: What does the game need?
+      description: Anything you know about ports (TCP or UDP), RAM, a Steam app id, mod or plugin support, a query protocol, RCON, or settings files.
+  - type: textarea
+    id: egg
+    attributes:
+      label: Pterodactyl egg or install notes
+      description: Paste a link to the egg JSON, or attach it. Install scripts you already use help too.
+  - type: textarea
+    id: features
+    attributes:
+      label: Panel features you'd want for it
+      description: For example player lists, mod installs, wipes, a settings form or workshop support.
+  - type: dropdown
+    id: contribute
+    attributes:
+      label: Would you like to build the template?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true

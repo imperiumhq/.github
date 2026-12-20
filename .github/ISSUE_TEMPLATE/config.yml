@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question on Discord
+    url: https://discord.gg/T5n38kwYDq
+    about: Setup help, questions and ideas you want to talk through. The quickest way to get an answer.
+  - name: Read the docs
+    url: https://imperiumpanel.com/docs
+    about: Install guides and how Imperium works.
+  - name: Report a security problem
+    url: https://github.com/imperiumhq/panel/security/advisories/new
+    about: Please report security problems privately, never in a public issue. Email security@imperiumpanel.com works too.

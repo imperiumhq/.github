@@ -1,0 +1,72 @@
+name: Bug report
+description: Something in Imperium doesn't work the way it should.
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. If it's a security problem, stop here and report it privately from the Security tab, or email security@imperiumpanel.com.
+
+        Questions and setup help are quicker on [Discord](https://discord.gg/T5n38kwYDq).
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a Rust server's Files page
+        2. Upload a folder with 200 files
+        3. The upload stops at 40%
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part of Imperium?
+      options:
+        - Panel (what you see in the browser)
+        - API (sign in, permissions, API responses)
+        - Daemon (imperiumd, anything on a node)
+        - Installer
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game or template
+      description: If it's about a game server, which game and template.
+      placeholder: Palworld, the default template
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: The panel version from Admin, Updates, `imperiumd --version`, or the commit you built from.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, OS and architecture
+      placeholder: Firefox 133 on Windows 11, node on Ubuntu 24.04 amd64
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Browser console errors, API logs, or `journalctl -u imperiumd -n 200`. Remove tokens, IP addresses and hostnames you don't want public.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and this isn't a duplicate.
+          required: true
+        - label: I removed secrets and private details from what I pasted.
+          required: true
