@@ -8,7 +8,7 @@
 **Imperium** is a free, open-source panel for running game servers. It covers Minecraft, Rust, FiveM, Garry's Mod, ARK, Palworld, Valheim and more. The goal is one command to install it, with everything after that happening in your browser:
 
 ```sh
-curl -fsSL rcon.sh | sh
+curl -fsSL https://rcon.sh | sh
 ```
 
 The installer isn't out yet. See the status below.
